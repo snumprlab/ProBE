@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+checkpoints/
+outputs/
+data/
+logs/
+wandb/
+*.mp4
+*.npz
+MUJOCO_LOG.TXT

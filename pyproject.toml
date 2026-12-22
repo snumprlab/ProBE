@@ -1,0 +1,48 @@
+[project]
+name = "probe-vla"
+version = "0.1.0"
+description = "ProBE: Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openpi",
+    "openpi-client",
+    "huggingface-hub>=0.27.1",
+    "lerobot",
+    "tyro>=0.9.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.4",
+    "ruff>=0.8.6",
+]
+
+[tool.uv]
+override-dependencies = [
+    "ml-dtypes==0.4.1",
+    "tensorstore==0.1.74",
+    # NCCL 2.26.2 crashes on direct P2P collectives on Blackwell (B200) GPUs.
+    "nvidia-nccl-cu12==2.29.7; platform_machine == 'x86_64' and sys_platform == 'linux'",
+    "nvidia-nccl-cu12==2.26.5; platform_machine == 'aarch64' and sys_platform == 'linux'",
+]
+
+[tool.uv.sources]
+openpi = { path = "third_party/openpi", editable = true }
+openpi-client = { path = "third_party/openpi/packages/openpi-client", editable = true }
+lerobot = { git = "https://github.com/huggingface/lerobot", rev = "0cf864870cf29f4738d3ade893e6fd13fbd7cdb5" }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/probe"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["third_party"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
