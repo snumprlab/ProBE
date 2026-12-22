@@ -2,11 +2,11 @@
 
 Official implementation of **"Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing"**.
 
-[`Donghyun Shin`](https://donghyun1228.github.io/)\* | [`Jimin Ryu`](https://github.com/nick11967)\* | [`Byeonghwi Kim`](https://bhkim94.github.io/) | [`Yejun Kim`](https://github.com/yela318) | [`Seongwon Cho`](https://seongwon980.github.io/) | [`Jonghyun Choi`](https://ppolon.github.io/)
+[`Donghyun Shin`](https://donghyun1228.github.io/)\* | [`Jimin Ryu`](https://nick11967.github.io/)\* | [`Byeonghwi Kim`](https://bhkim94.github.io/) | [`Yejun Kim`](https://github.com/yela318) | [`Seongwon Cho`](https://seongwon980.github.io/) | [`Jonghyun Choi`](https://ppolon.github.io/)
 
 <sub><span style="color:gray">\* Equal contribution</span></sub>
 
-[Paper](https://arxiv.org/abs/2612.25949) | [Project Page](https://donghyun1228.github.io/projects/probe/) | [Checkpoints & Datasets](https://huggingface.co/collections/SNUMPR/probe-6b29fc14bf715b56162fa755)
+[Paper](https://arxiv.org/abs/2612.25949) | [Project Page](https://donghyun1228.github.io/projects/probe/) | [Models & Datasets](https://huggingface.co/collections/SNUMPR/probe-6b29fc14bf715b56162fa755)
 
 
 ## 🧭 Overview
